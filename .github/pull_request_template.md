@@ -20,6 +20,10 @@
 - [ ] `cd backend && uv run pytest -q` — <!-- the test count; which ones are new; was there a red run before the implementation -->
 - [ ] A mutation or a manual boundary check: <!-- what was broken and what went red -->
 
+<!-- Window availability changes only: link the owner ruling and both spec scenarios.
+Show the state-map row and evidence for a stale POST after closure and for reopening
+with and without an independent restriction. List unresolved decisions below. -->
+
 ## Not done / risks
 
 <!-- What is left for the next PR, what touches other parts (frontend, documentation). -->
