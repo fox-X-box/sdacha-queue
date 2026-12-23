@@ -23,6 +23,19 @@ checks:
 - If the clause is not in the reglament — stop and ask the owner. Interpreting the rule yourself is
   not allowed.
 
+## Before drafting a change to window availability
+
+- Read `spec://windows` and `spec://booking` together. Also open `docs/product/owner-decisions.md`
+  and `design/state-map.md` from the checkout. If context is missing, request the files.
+- In the proposal, distinguish a window transition from a slot refusal. Cancellation (§2.5)
+  cancels active bookings. A slot labelled “Booking closed” does not establish a window state.
+  Ask the owner about existing bookings, staff permissions and competing refusals. Record open
+  questions in the issue or PR and pause affected tasks until the answers have a § or D-NN.
+- In the change tasks, pair each transition with a design row (source of the visible reason
+  and available actions) and a contract check. Cover a stale selection: list an available slot,
+  close booking, then submit the old selection. Compare the refusal with a fresh listing.
+  After reopening, check both an eligible slot and one still blocked by §3.4.
+
 ## Change
 
 - `backend/app/rules.py` — pure rule functions, no database and no clock;
